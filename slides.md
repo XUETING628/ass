@@ -89,3 +89,22 @@ The work done $W$ is positive when the system expands against an external pressu
 </iframe>
 :::
 ::::
+
+---
+
+:::: {.columns}
+::: {.column width="50%"}
+### Machine 1 Analysis
+**Statistical Impact on Resistance:**
+
+- **Pressure (P):** Analyzed via ANOVA.
+- **Temperature (T):** Analyzed via ANOVA.
+- **Interaction (P*T):** Evaluated for synergistic effects.
+
+Significant factors (p < 0.05) indicate critical control points for manufacturing quality.
+:::
+
+::: {.column width="50%"}
+<iframe data-src='media/plots/resistance_analysis.html' width='100%' height='500px' style='border:none;'></iframe>
+:::
+::::
